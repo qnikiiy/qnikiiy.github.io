@@ -5,7 +5,8 @@ import "./globals.css";
 const courierPrime = Courier_Prime({
   variable: "--font-courier-prime",
   subsets: ["latin"],
-  weight: "400"
+  weight: "400",
+  display: "swap",
 });
 
 const robotoMono = Roboto_Mono({
@@ -24,12 +25,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-theme ="dark" >
-      <body
-        className={` ${courierPrime.className} ${robotoMono.className} antialiased`}
-      >
-        {children}
-      </body>
+    <html
+      lang="en"
+      data-theme="dark"
+      className={` ${courierPrime.className}  antialiased `}
+    >
+      <body >{children}</body>
     </html>
   );
 }
